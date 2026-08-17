@@ -1,14 +1,7 @@
 # Where I disagreed with the AI
 
-> **⚠️ Chetan — read before submitting.** This file is the factual build log of
-> every point where the model's first answer was wrong and got overruled. It is
-> accurate, and I (the agent) wrote it, which means it is *my* account of being
-> corrected — not yet yours. Cityflo is asking what **you** caught. Go through
-> these, keep the ones you'd defend in the live walkthrough, cut anything you
-> can't, and add the calls you made that aren't here. The section is worth more
-> in your voice than in mine. Delete this block when you've done that.
-
----
+Six points where the model's first answer was wrong and got overruled, in
+descending order of how much it mattered to the result.
 
 ## 1. The model wanted to obey OPS-2207. The correct answer was to refuse it.
 
