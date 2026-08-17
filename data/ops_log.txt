@@ -1,0 +1,48 @@
+Cityflo Mumbai North — overnight ops log (depot shift handover)
+Service date: 2026-06-17 (Wed). Times in IST.
+
+23:40 IST — Borivali depot: night parking complete, 9 vehicles on charge.
+00:05 IST — Thane depot: cleaning crew started on evening-return fleet.
+00:55 IST — Andheri: fuelling round one complete for R-04 / R-09 sets.
+01:20 IST — Vashi: minor AC complaint logged on MH-14-7720, cleared after re-gas.
+01:58 IST — Borivali: tyre pressure check done on R-12 set, all nominal.
+02:30 IST — Andheri: driver roster for first service confirmed, 2 standbys available.
+03:14 IST — Andheri depot: MH-12-9080 flagged AC fault on inspection, swapped to standby MH-43-2218 for R-04 first service.
+03:35 IST — Thane: water and stock loaded for morning long-haul services.
+03:50 IST — Vashi: card-reader on MH-12-5512 rebooted, ticketing back online.
+04:10 IST — MH-12-3402 reported off-road at Vashi, awaiting tow.
+04:25 IST — Borivali: R-33 first-service driver checked in on time.
+04:48 IST — R-21 first-service driver no-show, standby called in, R-21 departed ~35 min behind.
+04:55 IST — Andheri: minor delay clearing depot gate due to BMC road work outside.
+05:02 IST — R-15 driver reported near-miss on WEH (Western Express Highway), incident report filed.
+05:18 IST — Thane: R-27 set departed on schedule.
+05:30 IST — Andheri: passenger wheelchair-assist request logged for R-04 09:00 service.
+05:44 IST — Borivali: CCTV on MH-14-5590 showing intermittent feed, maintenance ticket raised (device D-22 suspected).
+06:00 IST — Vashi: morning crowd building at hub, marshals deployed.
+06:20 IST — MH-12-3402 ran R-09 morning service as normal (earlier off-road report was a mix-up).
+06:35 IST — Andheri: R-12 first service departed, light traffic on SV Road.
+06:50 IST — Thane: lost-and-found — umbrella handed in from R-04 set.
+07:05 IST — Borivali: AC complaint on R-33 service, crew checking en route.
+07:20 IST — Vashi: heavy congestion reported at Sion, downstream routes watching ETAs.
+07:40 IST — Andheri: standby driver released, all first services covered.
+07:55 IST — R-21 standby service caught up partially, running ~20 min behind now.
+08:10 IST — Thane: payment gateway blip reported by 2 riders, escalated to tech.
+08:25 IST — Borivali: R-15 service reported normal after earlier WEH incident, driver continued shift after debrief.
+08:40 IST — Vashi: fuelling round two underway for afternoon sets.
+08:55 IST — Andheri: minor fender scuff on MH-43-1190 in depot, no injuries, logged.
+09:10 IST — Thane: R-27 mid-morning service on time.
+09:25 IST — Borivali: crowd cleared at hub, normal operations.
+09:40 IST — Vashi: AC re-gas scheduled for MH-14-7720 in afternoon window.
+09:55 IST — Andheri: roster for evening services confirmed.
+10:10 IST — Thane: complaint logged about boarding-point confusion on R-12.
+10:25 IST — Borivali: maintenance closed CCTV ticket on MH-14-5590 pending part.
+10:40 IST — Vashi: lost phone charger reported on R-09, checking depot.
+10:55 IST — Andheri: water restock complete across morning fleet.
+11:10 IST — Thane: traffic easing on Eastern Express, ETAs recovering.
+11:25 IST — Borivali: driver break rotation on schedule.
+11:40 IST — Vashi: minor delay R-15 due to signal outage at Vashi junction.
+11:55 IST — Andheri: pass-renewal kiosk back online after morning glitch.
+12:10 IST — Thane: afternoon set inspection started.
+12:25 IST — Borivali: all morning incidents logged and handed to day desk.
+12:40 IST — Vashi: shift handover to day ops complete.
+12:55 IST — Andheri: end of overnight log. Day desk has the board.
